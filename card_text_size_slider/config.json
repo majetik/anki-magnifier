@@ -1,0 +1,6 @@
+{
+    "size_percent": 100,
+    "min_percent": 50,
+    "max_percent": 300,
+    "step_percent": 5
+}
